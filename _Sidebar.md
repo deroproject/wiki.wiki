@@ -2,7 +2,7 @@
 **Basics**
 - [Home](https://github.com/deroproject/wiki/wiki/)
 - [Dero Whitepaper](https://github.com/deroproject/documentation/blob/master/Dero_Whitepaper.pdf)
-- [Getting Dero wallet]
+- [Dero wallet/daemon Quickstart](https://github.com/deroproject/wiki/wiki/Dero-Quickstart)
 - [Home]
 - [Home]
 - [Home]
