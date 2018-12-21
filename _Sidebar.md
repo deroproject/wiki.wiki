@@ -5,7 +5,7 @@
 - [Quickstart](https://github.com/deroproject/wiki/wiki/Dero-Quickstart)
 - [Home]
 - [Home]
-- [Home]
+- **[Important Links](https://github.com/deroproject/wiki/wiki/Important-Links)**
 - [Home]
 - [Home]
 - [Home]
