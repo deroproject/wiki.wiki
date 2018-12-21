@@ -11,5 +11,6 @@ Choose Option 3 to restore wallet from old seed.
 **Dero daemon in action:**  
 ![Dero daemon](https://raw.githubusercontent.com/deroproject/wiki/master/images/Dero-daemon2.png "Dero daemon")
 
+[For more details and discussion about wallet click here](https://forum.dero.io/t/create-backup-restore-dero-wallet-in-one-minute/110)
 
 
