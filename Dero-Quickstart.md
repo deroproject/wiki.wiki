@@ -10,7 +10,7 @@
 
 [Click here for detailed steps how to run Dero full node](https://forum.dero.io/t/how-to-run-full-dero-node/813).
 
-For detailed walk through to create/restore Dero wallet see: [Create/Restore DERO Wallet in one minute](https://forum.dero.io/t/create-backup-restore-dero-wallet-in-one-minute/110)
+[Click here to Create/Restore DERO Wallet in one minute](https://forum.dero.io/t/create-backup-restore-dero-wallet-in-one-minute/110)
 
 
 **DERO Daemon in action**
