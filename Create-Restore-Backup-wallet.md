@@ -2,6 +2,9 @@
 #Always backup your 25 words seed. 
 
 [Download](https://github.com/deroproject/derosuite/releases) pre-compiled DERO binaries for ARM, INTEL, MAC platform and Windows, Mac, FreeBSD, OpenBSD, Linux etc. Operating systems.  
-Choose Option 2 to create new wallet  
-Choose Option 3 to restore wallet from old seed  
-![Dero cmdline menu based wallet.](https://raw.githubusercontent.com/deroproject/wiki/master/images/Dero-wallet.png?raw=true)
+**Choose Option 2 to create new wallet  **
+**Choose Option 3 to restore wallet from old seed  **
+![Dero cmdline menu based wallet.](https://raw.githubusercontent.com/deroproject/wiki/master/images/Dero-wallet.png?raw=true "Dero Wallet")
+
+![Dero daemon](https://raw.githubusercontent.com/deroproject/wiki/master/images/Dero-daemon2.png "Dero daemon")
+
