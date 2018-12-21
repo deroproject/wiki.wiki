@@ -6,7 +6,7 @@
 - [Create/Restore Wallet](https://github.com/deroproject/wiki/wiki/Create-Restore-Backup-wallet)
 - [Mining](https://github.com/deroproject/wiki/wiki/Mining)
 - **[Important Links](https://github.com/deroproject/wiki/wiki/Important-Links)**
-- [Home]
+- [RPC API](https://github.com/deroproject/documentation/blob/master/Dero_RPC_API.pdf)
 - [Home]
 - [Home]
 - [Home]
