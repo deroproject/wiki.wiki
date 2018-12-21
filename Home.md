@@ -1,4 +1,27 @@
 # Welcome to the Dero Project wiki!
 
-Dero has written its own blockchain completely from scratch.
-DERO is first blockchain to have complete SSL in P2P layer.
+# DERO: Secure, Private CryptoNote DAG Blockchain with Smart Contracts
+## ABOUT DERO PROJECT
+DERO is decentralized DAG(Directed Acyclic Graph) based blockchain with enhanced reliability, privacy, security, and usability. Consensus algorithm is PoW based on original cryptonight. DERO is industry leading and the first blockchain to have bulletproofs, TLS encrypted Network.
+
+### DERO blockchain has the following salient features:
+ - DAG Based: No orphan blocks, No soft-forks.
+ - 12 Second Block time.
+ - Extremely fast transactions with 2 minutes confirmation time.
+ - SSL/TLS P2P Network.
+ - CryptoNote: Fully Encrypted Blockchain
+ - BulletProofs: Zero Knowledge range-proofs(NIZK).
+ - Ring signatures.
+ - Fully Auditable Supply.
+ - DERO blockchain is written from scratch in Golang. 
+ - Developed and maintained by original developers.
+
+### DERO DAG
+DERO DAG implementation builds outs a main chain from the DAG network of blocks which refers to main blocks (100% reward) and side blocks (67% rewards). Side blocks contribute to chain PoW security and thus traditional 51% attacks are not possible on DERO network. If DERO network finds another block at the same height, instead of choosing one, DERO include both blocks. Thus, rendering the 51% attack futile.
+
+
+Traditional Blockchains process blocks as single unit of computation(if a double-spend tx occurs within the block, entire block is rejected). However DERO network accepts such blocks since DERO blockchain considers transaction as a single unit of computation.DERO blocks may contain duplicate or double-spend transactions which are filtered by client protocol and ignored by the network. DERO DAG processes transactions atomically one transaction at a time.
+
+
+**DERO DAG in action**
+![DERO DAG](http://seeds.dero.io/images/Dag1.jpeg)
