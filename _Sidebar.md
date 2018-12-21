@@ -4,7 +4,7 @@
 - [Whitepaper](https://github.com/deroproject/documentation/blob/master/Dero_Whitepaper.pdf)
 - [Quickstart](https://github.com/deroproject/wiki/wiki/Dero-Quickstart)
 - [Create/Restore Wallet](https://github.com/deroproject/wiki/wiki/Create-Restore-Backup-wallet)
-- [Home]
+- [Mining](https://github.com/deroproject/wiki/wiki/Mining)
 - **[Important Links](https://github.com/deroproject/wiki/wiki/Important-Links)**
 - [Home]
 - [Home]
