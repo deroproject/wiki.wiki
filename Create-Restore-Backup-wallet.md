@@ -1,5 +1,5 @@
-#Create Restore Backup Dero wallet
-#Always backup your 25 words seed. 
+## Create Restore Backup Dero wallet
+# Always backup your 25 words seed.  
 
 [Download](https://github.com/deroproject/derosuite/releases) pre-compiled DERO binaries for ARM, INTEL, MAC platform and Windows, Mac, FreeBSD, OpenBSD, Linux etc. Operating systems.  
 Choose Option 2 to create new wallet.  
