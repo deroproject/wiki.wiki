@@ -11,7 +11,7 @@ DERO is decentralized DAG(Directed Acyclic Graph) based blockchain with enhanced
  - BulletProofs: Zero Knowledge range-proofs(NIZK).
  - Ring signatures.
  - Fully Auditable Supply.
- - DERO blockchain is written from scratch in Golang. 
+ - DERO blockchain is written from scratch in Golang. [See all unique blockchains from scratch.](https://twitter.com/cryptic_monk/status/999227961059528704) 
  - Developed and maintained by original developers.
 
 ### DERO DAG
