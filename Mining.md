@@ -17,5 +17,5 @@ Dero uses orignal **cryptonight** algorithm for mining.
 
 
 ### Pool Operators 
-keep sharetime to 2-4 secs for better efficiency.After DERO Atlantis upgrade orignal CryptoNote Pool software does not work with DERO. There are minor modifications to support 12 secs blocktime.[check here](https://git.dero.io/Captain/dero-pool)   
+keep sharetime to 2-4 secs for better efficiency.After DERO Atlantis upgrade orignal CryptoNote Pool software does not work with DERO. There are some minor modifications to support 12 secs blocktime. [check here](https://git.dero.io/Captain/dero-pool)   
 
