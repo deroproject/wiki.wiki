@@ -1,6 +1,7 @@
 # Dero Project
 **Basics**
 - [Home](https://github.com/deroproject/wiki/wiki/)
+- [Download](https://github.com/deroproject/wiki/wiki/Download)
 - [Whitepaper](https://github.com/deroproject/documentation/blob/master/Dero_Whitepaper.pdf)
 - [Quickstart](https://github.com/deroproject/wiki/wiki/Dero-Quickstart)
 - [Create/Restore Wallet](https://github.com/deroproject/wiki/wiki/Create-Restore-Backup-wallet)
