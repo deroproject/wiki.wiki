@@ -12,3 +12,6 @@
 - [Home]  
 
 **Smart Contracts**  
+- [Testnet]
+- [Example]
+- [Game]      
