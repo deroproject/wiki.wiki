@@ -13,6 +13,6 @@
 
 
 **Smart Contracts**  
+- [API]
 - [Testnet]
-- [Example]
-- [Game]      
+- [Examples]      
