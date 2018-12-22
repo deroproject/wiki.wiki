@@ -6,6 +6,7 @@
 - [Quickstart](https://github.com/deroproject/wiki/wiki/Dero-Quickstart)
 - [Create/Restore Wallet](https://github.com/deroproject/wiki/wiki/Create-Restore-Backup-wallet)
 - [Mining](https://github.com/deroproject/wiki/wiki/Mining)
+- [Run Full Node](https://github.com/deroproject/wiki/wiki/Run-Dero-Full-Node)
 - [RPC API](https://github.com/deroproject/documentation/blob/master/Dero_RPC_API.pdf)
 - [Trading](https://github.com/deroproject/wiki/wiki/Trading)
 - [Important Links](https://github.com/deroproject/wiki/wiki/Important-Links)
