@@ -9,7 +9,7 @@
 - [Trading](https://github.com/deroproject/wiki/wiki/Trading)
 - [Important Links](https://github.com/deroproject/wiki/wiki/Important-Links)
 - [Cold wallet](https://github.com/deroproject/wiki/wiki/Cold-wallet)
-- [Home]  
+
 
 **Smart Contracts**  
 - [Testnet]
