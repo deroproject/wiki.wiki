@@ -5,6 +5,7 @@
 
 ### DERO blockchain has the following salient features:
  - DAG Based: No orphan blocks, No soft-forks.
+ - 51% Attack resistant. 
  - 12 Second Block time.
  - Extremely fast transactions with 2 minutes confirmation time.
  - SSL/TLS P2P Network.
