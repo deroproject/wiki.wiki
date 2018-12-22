@@ -7,6 +7,8 @@
 - [Mining](https://github.com/deroproject/wiki/wiki/Mining)
 - **[Important Links](https://github.com/deroproject/wiki/wiki/Important-Links)**
 - [RPC API](https://github.com/deroproject/documentation/blob/master/Dero_RPC_API.pdf)
+- [Trading](https://github.com/deroproject/wiki/wiki/Trading)
 - [Home]
-- [Home]
-- [Home]
+- [Home]  
+
+**Smart Contracts**  
