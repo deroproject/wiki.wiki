@@ -4,7 +4,7 @@
 [DERO](https://github.com/deroproject/derosuite) is decentralized DAG(Directed Acyclic Graph) based blockchain with enhanced reliability, privacy, security, and usability. Consensus algorithm is PoW based on original cryptonight. DERO is industry leading and the first blockchain to have bulletproofs, TLS encrypted Network.
 
 ### DERO blockchain has the following salient features:
- - DAG Based: No orphan blocks, No soft-forks.
+ - [DAG Based: No orphan blocks, No soft-forks.](https://github.com/deroproject/wiki/wiki#dero-dag)
  - [51% Attack resistant.](https://github.com/deroproject/wiki/wiki#dero-dag) 
  - 12 Second Block time.
  - Extremely fast transactions with 2 minutes confirmation time.
