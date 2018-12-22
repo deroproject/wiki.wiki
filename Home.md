@@ -23,5 +23,5 @@ DERO DAG implementation builds outs a main chain from the DAG network of blocks 
 Traditional Blockchains process blocks as single unit of computation(if a double-spend tx occurs within the block, entire block is rejected). However DERO network accepts such blocks since DERO blockchain considers transaction as a single unit of computation.DERO blocks may contain duplicate or double-spend transactions which are filtered by client protocol and ignored by the network. DERO DAG processes transactions atomically one transaction at a time.
 
 
-**DERO DAG in action**
+**DERO DAG in action** [Live](https://stats.atlantis.dero.live/)
 ![DERO DAG](http://seeds.dero.io/images/Dag1.jpeg)
