@@ -10,7 +10,7 @@
  - Extremely fast transactions with 2 minutes confirmation time.
  - SSL/TLS P2P Network.
  - CryptoNote: Fully Encrypted Blockchain
- - BulletProofs: Zero Knowledge range-proofs(NIZK).
+ - [Fastest Dero Rocket BulletProofs](https://github.com/deroproject/derosuite#about-dero-rocket-bulletproofs): Zero Knowledge range-proofs(NIZK). 
  - Ring signatures.
  - Fully Auditable Supply.
  - DERO blockchain is written from scratch in Golang. [See all unique blockchains from scratch.](https://twitter.com/cryptic_monk/status/999227961059528704) 
