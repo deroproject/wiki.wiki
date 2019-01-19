@@ -13,7 +13,7 @@
 - [Cold wallet](https://github.com/deroproject/wiki/wiki/Cold-wallet)
 
 
-**Smart Contracts**  
+**[Smart Contracts](https://github.com/deroproject/wiki/wiki/smartcontracts)**  
 - [API]
 - [Testnet]
 - [Examples]      
