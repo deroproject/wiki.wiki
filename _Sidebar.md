@@ -14,6 +14,6 @@
 
 
 **[Smart Contracts](https://github.com/deroproject/wiki/wiki/smartcontracts)**  
-- [API]
+- [Dero Virtual Machine](https://github.com/deroproject/wiki/wiki/dero-virtual-machine)
 - [Testnet]
 - [Examples]      
