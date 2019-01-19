@@ -14,6 +14,6 @@
 
 
 **[Smart Contracts](https://github.com/deroproject/wiki/wiki/smartcontracts)**  
-- [Dero Virtual Machine](https://github.com/deroproject/wiki/wiki/dero-virtual-machine)
+- [Dero Virtual Machine](https://github.com/deroproject/wiki/wiki/Dero-Virtual-Machine)
 - [Dero First Smart Contract](https://github.com/deroproject/wiki/wiki/Dero-Smart-Contract-Example)
 - [Other Smart Contract Examples](https://forum.dero.io/t/dero-smart-contract-build-competition/891)      
