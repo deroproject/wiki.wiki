@@ -1,9 +1,15 @@
 # Welcome to the Dero Project wiki!
 [Explorer](https://explorer.dero.io) [Source](https://github.com/deroproject/derosuite) [Twitter](https://twitter.com/DeroProject) [Discord](https://discord.gg/H95TJDp) [Forum](https://forum.dero.io/) [Github](https://github.com/deroproject/derosuite) [Stats](http://network.dero.io) [WebWallet](https://wallet.dero.io/) 
-## ABOUT DERO PROJECT
+
+### Table of Contents
+[ABOUT DERO PROJECT](#about-dero-project)  
+[Dero DAG](#dero-dag)
+
+#### ABOUT DERO PROJECT
 [DERO](https://github.com/deroproject/derosuite) is decentralized DAG(Directed Acyclic Graph) based blockchain with enhanced reliability, privacy, security, and usability. Consensus algorithm is PoW based on original cryptonight. DERO is industry leading and the first blockchain to have bulletproofs, TLS encrypted Network.
 
-### DERO blockchain has the following salient features:
+
+#### DERO blockchain has the following salient features:
  - [DAG Based: No orphan blocks, No soft-forks.](https://github.com/deroproject/wiki/wiki#dero-dag)
  - [51% Attack resistant.](https://github.com/deroproject/wiki/wiki#dero-dag) 
  - 12 Second Block time.
@@ -16,7 +22,7 @@
  - DERO blockchain is written from scratch in Golang. [See all unique blockchains from scratch.](https://twitter.com/cryptic_monk/status/999227961059528704) 
  - Developed and maintained by original developers.
 
-### DERO DAG
+#### DERO DAG
 DERO DAG implementation builds outs a main chain from the DAG network of blocks which refers to main blocks (100% reward) and side blocks (67% rewards). Side blocks contribute to chain PoW security and thus traditional 51% attacks are not possible on DERO network. If DERO network finds another block at the same height, instead of choosing one, DERO include both blocks. **Thus, rendering the 51% attack futile**.
 
 
