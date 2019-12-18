@@ -1,6 +1,5 @@
 # Dero Project
 **Basics**
-- [Start](https://github.com/deroproject/wiki/wiki/start)
 - [Home](https://github.com/deroproject/wiki/wiki/)
 - [Download](https://github.com/deroproject/wiki/wiki/Download)
 - [Whitepaper](https://github.com/deroproject/documentation/blob/master/Dero_Whitepaper.pdf)
