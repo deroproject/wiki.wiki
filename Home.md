@@ -10,7 +10,9 @@
     1. [Dero Rocket Bulletproofs](#dero-rocket-bulletproofs)
     1. [Client Protocol](#client-protocol)
     1. [51% Attack Resistant](#51%-attack-resistant)
-
+1. [DERO Installation](#dero-installtion) 
+    1. [Installation From Source](#installation-from-source)  
+    1. [Installation From Binary](#installation-from-binary)  
 
 #### ABOUT DERO PROJECT
 [DERO](https://github.com/deroproject/derosuite) is decentralized DAG(Directed Acyclic Graph) based blockchain with enhanced reliability, privacy, security, and usability. Consensus algorithm is PoW based on original cryptonight. DERO is industry leading and the first blockchain to have bulletproofs, TLS encrypted Network.
@@ -57,4 +59,24 @@ Also there are several optimizations planned in near future in Dero rocket bulle
 
 #### 51% Attack Resistant  
 DERO DAG implementation builds outs a main chain from the DAG network of blocks which refers to main blocks (100% reward) and side blocks (8% rewards). Side blocks contribute to chain PoW security and thus traditional 51% attacks are not possible on DERO network. If DERO network finds another block at the same height, instead of choosing one, DERO include both blocks. Thus, rendering the 51% attack futile.
+
+#### DERO Installation
+DERO is written in golang and very easy to install both from source and binary. 
+##### Installation From Source
+Install Golang, minimum Golang 1.10.3 required.  
+In go workspace: ```go get -u github.com/deroproject/derosuite/...```  
+Check go workspace bin folder for derod, explorer and wallet binaries.   
+##### Installation From Binary
+Download [DERO binaries](https://github.com/deroproject/derosuite/releases) for ARM, INTEL, MAC platform and Windows, Mac, FreeBSD, OpenBSD, Linux etc. operating systems.  
+Most users required following binaries:  
+[Windows 7-10, Server 64bit/amd64 ](https://github.com/deroproject/derosuite/releases/download/v2.1.6-1/dero_windows_amd64_2.1.6-1.alpha.atlantis.07032019.zip)  
+[Windows 32bit/x86/386](https://github.com/deroproject/derosuite/releases/download/v2.1.6-1/dero_windows_x86_2.1.6-1.alpha.atlantis.07032019.zip)  
+[Linux 64bit/amd64](https://github.com/deroproject/derosuite/releases/download/v2.1.6-1/dero_linux_amd64_2.1.6-1.alpha.atlantis.07032019.tar.gz)  
+[Linux 32bit/x86](https://github.com/deroproject/derosuite/releases/download/v2.1.6-1/dero_linux_386_2.1.6-1.alpha.atlantis.07032019.tar.gz)  
+[FreeBSD 64bit/amd64](https://github.com/deroproject/derosuite/releases/download/v2.1.6-1/dero_freebsd_amd64_2.1.6-1.alpha.atlantis.07032019.tar.gz)  
+[OpenBSD 64bit/amd64](https://github.com/deroproject/derosuite/releases/download/v2.1.6-1/dero_openbsd_amd64_2.1.6-1.alpha.atlantis.07032019.tar.gz)  
+[Mac OS](https://github.com/deroproject/derosuite/releases/download/v2.1.6-1/dero_apple_mac_darwin_amd64_2.1.6-1.alpha.atlantis.07032019.tar.gz)  
+Contact for other hardware and OS.  
+
+
 
