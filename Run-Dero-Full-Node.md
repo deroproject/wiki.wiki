@@ -1,14 +1,10 @@
 ### Running Dero full node and part of Dero network.  
 
-* Step 1] [Download](https://github.com/deroproject/wiki/wiki/Download) latest Dero software. 
-* Step 2] Extract Dero software and change into that directory by cmd-prompt.
-* Step 3] Run derod.exe or derod-linux-amd64 depending on operating system. It will start syncing.  
+[Download](https://github.com/deroproject/wiki/wiki/Download) latest Dero software. 
+Run derod.exe or derod-linux-amd64 depending on your operating system. It will start syncing.  
+1. DERO daemon core cryptography is highly optimized and fast. 
+1. Use dedicated machine and SSD for best results.  
+1. VPS with 2-4 Cores, 4GB RAM, 60GB disk is recommended.  
 
-**Dero daemon example**
-![Dero daemon](https://raw.githubusercontent.com/deroproject/wiki/master/images/Dero-daemon2.png)  
-
-**Notes:**  
-
-* 1] Dero daemon core cryptography is highly optimized and fast. Use dedicated machine and SSD for best results. **VPS with 2-4 Cores, 4GB RAM, 40GB SSD disk and 1Gbps Network** is preferred. It should take max 2-5 hrs for complete sync. Derod daemon is availaible for Mac(Darwin), Linux, Windows, FreeBSD, OpenBSD etc. OS for Amd64,x86 and ARM architectures.  
-
-* 2] For faster sync [download Dero blockchain database copy](http://seeds.dero.io/blockchain/derod_database.db) in mainnet folder.
+**DERO Daemon in action**    
+![DERO Daemon](https://raw.githubusercontent.com/deroproject/documentation/master/images/derod1.png)  
