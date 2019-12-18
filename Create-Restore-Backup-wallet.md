@@ -1,7 +1,5 @@
-## Create Restore Backup Dero wallet
-### Always backup your 25 words seed. 
-
-## [Click here for Dero web wallet](https://derowallet.io/)
+#### Create Restore Backup Dero wallet
+#### Always backup your 25 words seed. 
 
 [Download](https://github.com/deroproject/derosuite/releases) pre-compiled DERO binaries for ARM, INTEL, MAC platform and Windows, Mac, FreeBSD, OpenBSD, Linux etc. Operating systems. 
 Wait for daemon and wallet to sync fully to see your final balance.  
