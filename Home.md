@@ -1,4 +1,4 @@
-# Welcome to the Dero Project wiki!
+#### Welcome to the Dero Project wiki!
 [Explorer](https://explorer.dero.io) [Source](https://github.com/deroproject/derosuite) [Twitter](https://twitter.com/DeroProject) [Discord](https://discord.gg/H95TJDp) [Forum](https://forum.dero.io/) [Github](https://github.com/deroproject/derosuite) [Stats](http://network.dero.io) [WebWallet](https://wallet.dero.io/) 
 
 ### Table of Contents
