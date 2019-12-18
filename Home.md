@@ -5,6 +5,7 @@
 1. [ABOUT DERO PROJECT](#about-dero-project) 
 1. [DERO Crypto](#dero-crypto) 
 1. [Technical](#technical) 
+1. [DERO PORTS](#dero-ports) 
 1. [DERO blockchain salient features](#dero-blockchain-salient-features) 
 1. [DERO Innovations](#dero-inovations) 
     1. [Dero DAG](#dero-dag)  
@@ -21,6 +22,7 @@
         1. [DERO WebWallet](#dero-web-wallet)  
         1. [DERO Gui Wallet ](#dero-gui-wallet)  
 1. [DERO Explorer](#dero-explorer) 
+1. [Proving DERO Transactions](#proving-dero-transactions) 
 
 #### ABOUT DERO PROJECT
 &nbsp; &nbsp; &nbsp; &nbsp; [DERO](https://github.com/deroproject/derosuite) is decentralized DAG(Directed Acyclic Graph) based blockchain with enhanced reliability, privacy, security, and usability. Consensus algorithm is PoW based on original cryptonight. DERO is industry leading and the first blockchain to have bulletproofs, TLS encrypted Network.  
@@ -31,6 +33,17 @@
 &nbsp; &nbsp; &nbsp; &nbsp; Some new improvements were discovered and implemented (There are number of other improvements which are not explained here). Major improvements are in the Double-Base Double-Scalar Multiplication while validating bulletproofs. A typical bulletproof takes ~15-17 ms to verify. Optimised bulletproofs takes ~1 to ~2 ms(simple bulletproof, no aggregate/batching). Since, in the case of bulletproofs the bases are fixed, we can use precompute table to convert 64*2 Base Scalar multiplication into doublings and additions (NOTE: We do not use Bos-Coster/Pippienger methods). This time can be again easily decreased to .5 ms with some more optimizations. With batching and aggregation, 5000 range-proofs (~2500 TX) can be easily verified on even a laptop. The implementation for bulletproofs is in github.com/deroproject/derosuite/crypto/ringct/bulletproof.go , optimized version is in github.com/deroproject/derosuite/crypto/ringct/bulletproof_ultrafast.go
 
 &nbsp; &nbsp; &nbsp; &nbsp; There are other optimizations such as base-scalar multiplication could be done in less than a microsecond. Some of these optimizations are not yet deployed and may be deployed at a later stage.  
+
+#### DERO PORTS
+**Mainnet:**  
+P2P Default Port: 20202  
+RPC Default Port: 20206  
+Wallet RPC Default Port: 20209  
+
+**Testnet:**  
+P2P Default Port: 30303  
+RPC Default Port: 30306  
+Wallet RPC Default Port: 30309  
 
 #### Technical
 &nbsp; &nbsp; &nbsp; &nbsp; For specific details of current DERO core (daemon) implementation and capabilities, see below:  
