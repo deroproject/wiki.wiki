@@ -155,9 +155,18 @@ If DERO daemon is not running start DERO wallet with --remote option like follwo
 
 #### DERO Explorer
 [DERO Explorer](https://explorer.dero.io/) is used to check and confirm transaction  on DERO Network.  
-DERO users can run their own explorer on local machine and can [browse](http://127.0.0.1:8080) on local machine.  
+DERO users can run their own explorer on local machine and can [browse](http://127.0.0.1:8080) on local machine port 8080.  
 ![DERO Explorer](https://github.com/deroproject/documentation/raw/master/images/dero_explorer.png)
 *DERO EXPLORER Screenshot*  
+
+#### Proving DERO Transactions
+DERO blockchain is completely private, so anyone cannot view, confirm, verify any other's wallet balance or any transactions. So to prove any transaction you require *Tx private key* and *receiver address*.  
+Tx private key can be obtained using get_tx_key command in dero-wallet-cli.  
+Enter the *Tx private key* and *receiver address* in [DERO EXPLORER](https://explorer.dero.io)  
+![DERO Explorer Proving Transaction](https://github.com/deroproject/documentation/raw/master/images/explorer-prove-tx.png)
+*DERO Explorer Proving Transaction*  
+
+
 
 
 
