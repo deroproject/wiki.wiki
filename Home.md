@@ -1,6 +1,8 @@
 # Welcome to the Dero Project wiki!
 [Explorer](https://explorer.dero.io) [Source](https://github.com/deroproject/derosuite) [Twitter](https://twitter.com/DeroProject) [Discord](https://discord.gg/H95TJDp) [Forum](https://forum.dero.io/) [Github](https://github.com/deroproject/derosuite) [Stats](http://network.dero.io) [WebWallet](https://wallet.dero.io/) 
 
+DERO is the first crypto project to combine a Proof of Work blockchain with a DAG block structure and wholly anonymous transactions based on [CryptoNote Protocol](https://github.com/deroproject/documentation/blob/master/CryptoNote-WP.pdf). The fully distributed ledger processes transactions with a twelve-second average block time and is secure against majority hashrate attacks. DERO will be the first CryptoNote blockchain to have smart contracts on its native chain without any extra layers or secondary blockchains. At present DERO have Smart Contracts on [testnet](https://github.com/deroproject/documentation/blob/master/testnet/stargate.md).
+
 ### Table of Contents
 1. [ABOUT DERO PROJECT](#about-dero-project) 
 1. [DERO Crypto](#dero-crypto) 
@@ -111,7 +113,8 @@ Dero cmdline wallet is most reliable and has support of all functions. Cmdline w
 DERO cmdline wallet is menu based and very easy to operate. 
 Use various options to create, recover, transfer balance etc.  
 **NOTE:** DERO cmdline wallet by default connects DERO daemon running on local machine on port 20206.  
-If DERO daemon is not running start DERO wallet with --remote option like: **./dero-wallet-cli-linux-amd64 --remote** 
+If DERO daemon is not running start DERO wallet with --remote option like follwoing:  
+**./dero-wallet-cli-linux-amd64 --remote** 
  
 ![DERO Wallet](https://raw.githubusercontent.com/deroproject/documentation/master/images/wallet-recover2.png)  
 
