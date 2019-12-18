@@ -13,6 +13,9 @@
 1. [DERO Installation](#dero-installtion) 
     1. [Installation From Source](#installation-from-source)  
     1. [Installation From Binary](#installation-from-binary)  
+1. [Next Step After DERO Installation](#next-step-after-dero-installation) 
+    1. [Running DERO Daemon](#running-dero-daemon)  
+    1. [Running DERO wallet](#running-dero-wallet)  
 
 #### ABOUT DERO PROJECT
 [DERO](https://github.com/deroproject/derosuite) is decentralized DAG(Directed Acyclic Graph) based blockchain with enhanced reliability, privacy, security, and usability. Consensus algorithm is PoW based on original cryptonight. DERO is industry leading and the first blockchain to have bulletproofs, TLS encrypted Network.
@@ -42,8 +45,11 @@ Following are DERO first and leading innovations.
 #### DERO DAG
 DERO DAG implementation builds outs a main chain from the DAG network of blocks which refers to main blocks (100% reward) and side blocks (67% rewards).  
 
+**DERO DAG in action** [Live](https://stats.dero.io/)  
+![DERO DAG stats.dero.io](https://raw.githubusercontent.com/deroproject/documentation/master/images/Dag1.jpeg)  
+
 **DERO DAG in action** [Live](https://network.dero.io/)  
-![DERO DAG](http://seeds.dero.io/images/Dag1.jpeg)  
+![DERO DAG network.dero.io](https://raw.githubusercontent.com/deroproject/documentation/master/images/dagx4.png)  
 
 #### Client Protocol
 Traditional Blockchains process blocks as single unit of computation(if a double-spend tx occurs within the block, entire block is rejected). However DERO network accepts such blocks since DERO blockchain considers transaction as a single unit of computation.DERO blocks may contain duplicate or double-spend transactions which are filtered by client protocol and ignored by the network. DERO DAG processes transactions atomically one transaction at a time.
@@ -76,7 +82,24 @@ Most users required following binaries:
 [FreeBSD 64bit/amd64](https://github.com/deroproject/derosuite/releases/download/v2.1.6-1/dero_freebsd_amd64_2.1.6-1.alpha.atlantis.07032019.tar.gz)  
 [OpenBSD 64bit/amd64](https://github.com/deroproject/derosuite/releases/download/v2.1.6-1/dero_openbsd_amd64_2.1.6-1.alpha.atlantis.07032019.tar.gz)  
 [Mac OS](https://github.com/deroproject/derosuite/releases/download/v2.1.6-1/dero_apple_mac_darwin_amd64_2.1.6-1.alpha.atlantis.07032019.tar.gz)  
-Contact for other hardware and OS.  
+Contact for support of other hardware and OS.  
+
+#### Next Step After DERO Installation  
+Running DERO daemon supports DERO network and shows your support to privacy.  
+
+#### Running DERO Daemon
+Run derod.exe or derod-linux-amd64 depending on your operating system. It will start syncing.  
+1. DERO daemon core cryptography is highly optimized and fast. 
+1. Use dedicated machine and SSD for best results.  
+1. VPS with 2-4 Cores, 4GB RAM, 60GB disk is recommended.  
+
+**DERO Daemon in action**    
+![DERO Daemon](https://raw.githubusercontent.com/deroproject/documentation/master/images/derod1.png)  
+
+
+
+#### Running DERO Wallet
+
 
 
 
