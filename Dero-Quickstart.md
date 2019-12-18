@@ -1,8 +1,8 @@
 #### DERO Quickstart
 
-#### [Click here for Dero Gui wallet](https://derowallet.io/)
+#### [DERO Web Wallet](https://wallet.dero.io)
 
-# Dero cmdline daemon and wallet 
+#### Dero cmdline daemon and wallet 
 1. Choose your Operating System and [download Dero software](https://github.com/deroproject/derosuite/releases)
 2. Extract the file and change to extracted folder in cmd prompt.
 3. Start derod daemon and wait to fully sync till prompt goes green.
