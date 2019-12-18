@@ -17,7 +17,7 @@
     1. [Running DERO Daemon](#running-dero-daemon)  
     1. [Running DERO wallet](#running-dero-wallet)  
         1. [DERO Cmdline Wallet](#dero-cmdline-wallet)  
-        1. [DERO WebWallet](#dero-webwallet)  
+        1. [DERO WebWallet](#dero-web-wallet)  
         1. [DERO Gui Wallet ](#dero-gui-wallet)  
 
 #### ABOUT DERO PROJECT
@@ -116,7 +116,7 @@ If DERO daemon is not running start DERO wallet with --remote option like: **./d
 ![DERO Wallet](https://raw.githubusercontent.com/deroproject/documentation/master/images/wallet-recover2.png)  
 
 #### DERO WEB Wallet 
-[Web Wallet](https://wallet.dero.io)
+[Web Wallet](https://wallet.dero.io) runs in your browser, your seeds, keys etc. never leave your browser.
 
 #### DERO GUI Wallet 
 [Download DERO GUI Wallet](https://github.com/deroproject/dero_gui_wallet/releases)
