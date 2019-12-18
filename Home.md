@@ -4,6 +4,7 @@
 ### Table of Contents
 1. [ABOUT DERO PROJECT](#about-dero-project) 
 1. [DERO Crypto](#dero-crypto) 
+1. [Technical](#technical) 
 1. [DERO blockchain salient features](#dero-blockchain-salient-features) 
 1. [DERO Innovations](#dero-inovations) 
     1. [Dero DAG](#dero-dag)  
@@ -29,7 +30,32 @@
 &nbsp; &nbsp; &nbsp; &nbsp; Secure and fast crypto is the basic necessity of this project and adequate amount of time has been devoted to develop/study/implement/audit it. Most of the crypto such as ring signatures have been studied by various researchers and are in production by number of projects. As far as the Bulletproofs are considered, since DERO is the first one to implement/deploy, they have been given a more detailed look. First, a bare bones bulletproofs was implemented, then implementations in development were studied (Benedict Bunz,XMR, Dalek Bulletproofs) and thus improving our own implementation.  
 &nbsp; &nbsp; &nbsp; &nbsp; Some new improvements were discovered and implemented (There are number of other improvements which are not explained here). Major improvements are in the Double-Base Double-Scalar Multiplication while validating bulletproofs. A typical bulletproof takes ~15-17 ms to verify. Optimised bulletproofs takes ~1 to ~2 ms(simple bulletproof, no aggregate/batching). Since, in the case of bulletproofs the bases are fixed, we can use precompute table to convert 64*2 Base Scalar multiplication into doublings and additions (NOTE: We do not use Bos-Coster/Pippienger methods). This time can be again easily decreased to .5 ms with some more optimizations. With batching and aggregation, 5000 range-proofs (~2500 TX) can be easily verified on even a laptop. The implementation for bulletproofs is in github.com/deroproject/derosuite/crypto/ringct/bulletproof.go , optimized version is in github.com/deroproject/derosuite/crypto/ringct/bulletproof_ultrafast.go
 
-&nbsp; &nbsp; &nbsp; &nbsp; There are other optimizations such as base-scalar multiplication could be done in less than a microsecond. Some of these optimizations are not yet deployed and may be deployed at a later stage.
+&nbsp; &nbsp; &nbsp; &nbsp; There are other optimizations such as base-scalar multiplication could be done in less than a microsecond. Some of these optimizations are not yet deployed and may be deployed at a later stage.  
+
+#### Technical
+&nbsp; &nbsp; &nbsp; &nbsp; For specific details of current DERO core (daemon) implementation and capabilities, see below:  
+1. **DAG:** No orphan blocks, No soft-forks.
+2. **BulletProofs:** Zero Knowledge range-proofs(NIZK)
+3. **Cryptonight Hash:** This is memory-bound algorithm. This provides assurance that all miners are equal. ( No miner has any advantage over common miners).
+4. **P2P Protocol:** This layers controls exchange of blocks, transactions and blockchain itself.
+5.  **Pederson Commitment:** (Part of ring confidential transactions): Pederson commitment algorithm is a cryptographic primitive that allows user to commit to a chosen value  while keeping it hidden to others. Pederson commitment  is used to hide all amounts without revealing the actual amount. It is a homomorphic commitment scheme.
+6.  **Borromean Signature:**  (Part of ring confidential transactions):  Borromean Signatures are used to prove that the commitment has a specific value, without revealing the value itself.
+7.  **Additive Homomorphic Encryption:** Additive Homomorphic Encryption is used to prove that sum of encrypted Input transaction amounts is EQUAL to sum of encrypted output amounts. This is based on Homomorphic Pederson commitment scheme.
+8.  **Multilayered Linkable Spontaneous Anonymous Group (MLSAG) :** (Part of ring confidential transactions): MLSAG gives DERO untraceability and increases privacy and fungibility. MLSAG is a user controlled parameter ( Mixin) which the user can change to improve his privacy. Mixin of minimal amount is enforced and user cannot disable it.
+9.  **Ring Confidential Transactions:** Gives untraceability , privacy and fungibility while making sure that the system is stable and secure.
+10.  **Core-Consensus Protocol implemented:** Consensus protocol serves 2 major purpose
+   1. Protects the system from adversaries and protects it from forking and tampering.
+   2. Next block in the chain is the one and only correct version of truth ( balances).
+11.  **Proof-of-Work(PoW) algorithm:**  PoW part of core consensus protocol which is used to cryptographically prove that X amount of work has been done to successfully find a block.
+12.  **Difficulty algorithm**: Difficulty algorithm controls the system so as blocks are found roughly at the same speed, irrespective of the number and amount of mining power deployed.
+13.  **Serialization/De-serialization of blocks**: Capability to encode/decode/process blocks .
+14.  **Serialization/De-serialization of transactions**: Capability to encode/decode/process transactions.
+15.  **Transaction validity and verification**: Any transactions flowing within the DERO network are validated,verified.
+16.  **Socks proxy:** Socks proxy has been implemented and integrated within the daemon to decrease user identifiability and  improve user anonymity.
+17.  **Interactive daemon** can print blocks, txs, even entire blockchain from within the daemon 
+18.  **status, diff, print_bc, print_block, print_tx** and several other commands implemented
+19.  GO DERO Daemon has both mainnet, testnet support.
+20.  **Enhanced Reliability, Privacy, Security, Useability, Portabilty assured.**
 
 
 #### DERO blockchain salient features
@@ -74,7 +100,7 @@
 
 #### DERO Installation
 &nbsp; &nbsp; &nbsp; &nbsp; DERO is written in golang and very easy to install both from source and binary. 
-##### Installation From Source
+#### Installation From Source
 1. Install Golang, minimum Golang 1.10.3 required.  
 1. In go workspace: ```go get -u github.com/deroproject/derosuite/...```  
 1. Check go workspace bin folder for binaries. 
@@ -83,7 +109,7 @@
     1. dero-wallet-cli-linux-amd64 -> DERO cmdline wallet.  
     1. explorer-linux-amd64 -> DERO Explorer. Yes, DERO has prebuilt personal explorer also for advance privacy users.
 
-##### Installation From Binary
+#### Installation From Binary
 &nbsp; &nbsp; &nbsp; &nbsp; Download [DERO binaries](https://github.com/deroproject/derosuite/releases) for ARM, INTEL, MAC platform and Windows, Mac, FreeBSD, OpenBSD, Linux etc. operating systems.  
 Most users required following binaries:  
 [Windows 7-10, Server 64bit/amd64 ](https://github.com/deroproject/derosuite/releases/download/v2.1.6-1/dero_windows_amd64_2.1.6-1.alpha.atlantis.07032019.zip)  
