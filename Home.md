@@ -11,7 +11,7 @@
     1. [Dero DAG](#dero-dag)  
     1. [Dero Rocket Bulletproofs](#dero-rocket-bulletproofs)
     1. [Client Protocol](#client-protocol)
-    1. [51% Attack Resistant](#51%-attack-resistant)
+    1. [51% Attack Resistant](#51-attack-resistant)
 1. [DERO Mining](#dero-mining) 
 1. [DERO Installation](#dero-installation) 
     1. [Installation From Source](#installation-from-source)  
@@ -73,13 +73,13 @@ Wallet RPC Default Port: 30309
 
 
 #### DERO blockchain salient features
- - [DAG Based: No orphan blocks, No soft-forks.](https://github.com/deroproject/wiki/wiki#dero-dag)
- - [51% Attack resistant.](https://github.com/deroproject/wiki/wiki#dero-dag) 
+ - [DAG Based: No orphan blocks, No soft-forks.](#dero-dag)
+ - [51% Attack resistant.](#51-attack-resistant) 
  - 12 Second Block time.
  - Extremely fast transactions with 2 minutes confirmation time.
  - SSL/TLS P2P Network.
  - CryptoNote: Fully Encrypted Blockchain
- - [Dero Fastest Rocket BulletProofs](https://github.com/deroproject/derosuite#about-dero-rocket-bulletproofs): Zero Knowledge range-proofs(NIZK). 
+ - [Dero Fastest Rocket BulletProofs](#dero-rocket-bulletproofs): Zero Knowledge range-proofs(NIZK). 
  - Ring signatures.
  - Fully Auditable Supply.
  - DERO blockchain is written from scratch in Golang. [See all unique blockchains from scratch.](https://twitter.com/cryptic_monk/status/999227961059528704) 
