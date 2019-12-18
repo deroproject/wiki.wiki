@@ -138,7 +138,7 @@ Contact for support of other hardware and OS.
 &nbsp; &nbsp; &nbsp; &nbsp; Running DERO daemon supports DERO network and shows your support to privacy.  
 
 #### Running DERO Daemon
-&nbsp; &nbsp; &nbsp; &nbsp; Run derod.exe or derod-linux-amd64 depending on your operating system. It will start syncing.  
+&nbsp; &nbsp; &nbsp; &nbsp; Run derod.exe or derod-linux-amd64 depending on your operating system. It will start syncing.
 1. DERO daemon core cryptography is highly optimized and fast. 
 1. Use dedicated machine and SSD for best results.  
 1. VPS with 2-4 Cores, 4GB RAM, 60GB disk is recommended.  
@@ -153,7 +153,7 @@ Dero cmdline wallet is most reliable and has support of all functions. Cmdline w
 &nbsp; &nbsp; &nbsp; &nbsp; DERO cmdline wallet is menu based and very easy to operate. 
 Use various options to create, recover, transfer balance etc.  
 **NOTE:** DERO cmdline wallet by default connects DERO daemon running on local machine on port 20206.  
-If DERO daemon is not running start DERO wallet with --remote option like follwoing:  
+If DERO daemon is not running start DERO wallet with --remote option like following:  
 **./dero-wallet-cli-linux-amd64 --remote** 
  
 ![DERO Wallet](https://raw.githubusercontent.com/deroproject/documentation/master/images/wallet-recover2.png)  
