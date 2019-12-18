@@ -16,6 +16,9 @@
 1. [Next Step After DERO Installation](#next-step-after-dero-installation) 
     1. [Running DERO Daemon](#running-dero-daemon)  
     1. [Running DERO wallet](#running-dero-wallet)  
+        1. [DERO Cmdline Wallet](#dero-cmdline-wallet)  
+        1. [DERO WebWallet](#dero-webwallet)  
+        1. [DERO Gui Wallet ](#dero-gui-wallet)  
 
 #### ABOUT DERO PROJECT
 [DERO](https://github.com/deroproject/derosuite) is decentralized DAG(Directed Acyclic Graph) based blockchain with enhanced reliability, privacy, security, and usability. Consensus algorithm is PoW based on original cryptonight. DERO is industry leading and the first blockchain to have bulletproofs, TLS encrypted Network.
@@ -71,7 +74,12 @@ DERO is written in golang and very easy to install both from source and binary.
 ##### Installation From Source
 Install Golang, minimum Golang 1.10.3 required.  
 In go workspace: ```go get -u github.com/deroproject/derosuite/...```  
-Check go workspace bin folder for derod, explorer and wallet binaries.   
+Check go workspace bin folder for binaries. 
+For example on Linux machine following binaries will be created:
+derod-linux-amd64 -> DERO daemon.  
+dero-wallet-cli-linux-amd64 -> DERO cmdline wallet.  
+explorer-linux-amd64 -> DERO Explorer. Yes, DERO has prebuilt personal explorer also for advance privacy users.
+
 ##### Installation From Binary
 Download [DERO binaries](https://github.com/deroproject/derosuite/releases) for ARM, INTEL, MAC platform and Windows, Mac, FreeBSD, OpenBSD, Linux etc. operating systems.  
 Most users required following binaries:  
@@ -96,9 +104,22 @@ Run derod.exe or derod-linux-amd64 depending on your operating system. It will s
 **DERO Daemon in action**    
 ![DERO Daemon](https://raw.githubusercontent.com/deroproject/documentation/master/images/derod1.png)  
 
+#### Running DERO Wallet 
+Dero cmdline wallet is most reliable and has support of all functions. Cmdline wallet is most secure and reliable.
 
+#### DERO Cmdline Wallet 
+DERO cmdline wallet is menu based and very easy to operate. 
+Use various options to create, recover, transfer balance etc.  
+**NOTE:** DERO cmdline wallet by default connects DERO daemon running on local machine on port 20206.  
+If DERO daemon is not running start DERO wallet with --remote option like: **./dero-wallet-cli-linux-amd64 --remote** 
+ 
+![DERO Wallet](https://raw.githubusercontent.com/deroproject/documentation/master/images/wallet-recover2.png)  
 
-#### Running DERO Wallet
+#### DERO WEB Wallet 
+[Web Wallet](https://wallet.dero.io)
+
+#### DERO GUI Wallet 
+[Download DERO GUI Wallet](https://github.com/deroproject/dero_gui_wallet/releases)
 
 
 
