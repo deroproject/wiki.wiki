@@ -1,6 +1,6 @@
-### DERO Quickstart
+#### DERO Quickstart
 
-# [Click here for Dero Gui wallet](https://derowallet.io/)
+#### [Click here for Dero Gui wallet](https://derowallet.io/)
 
 # Dero cmdline daemon and wallet 
 1. Choose your Operating System and [download Dero software](https://github.com/deroproject/derosuite/releases)
