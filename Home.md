@@ -35,11 +35,12 @@ There are other optimizations such as base-scalar multiplication could be done i
  - Developed and maintained by original developers.
 
 #### DERO Innovations
-Following are DERO first and innovations.
+Following are DERO first and leading innovations.
 
 #### DERO DAG
-DERO DAG implementation builds outs a main chain from the DAG network of blocks which refers to main blocks (100% reward) and side blocks (67% rewards). 
-**DERO DAG in action** [Live](https://stats.atlantis.dero.live/)  
+DERO DAG implementation builds outs a main chain from the DAG network of blocks which refers to main blocks (100% reward) and side blocks (67% rewards).  
+
+**DERO DAG in action** [Live](https://network.dero.io/)  
 ![DERO DAG](http://seeds.dero.io/images/Dag1.jpeg)  
 
 #### Client Protocol
