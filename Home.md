@@ -24,6 +24,7 @@
         1. [DERO Gui Wallet ](#dero-gui-wallet)  
 1. [DERO Explorer](#dero-explorer) 
 1. [Proving DERO Transactions](#proving-dero-transactions) 
+1. [DERO Network Dashboard](#dero-network-dashboard) 
 
 #### ABOUT DERO PROJECT
 &nbsp; &nbsp; &nbsp; &nbsp; [DERO](https://github.com/deroproject/derosuite) is decentralized DAG(Directed Acyclic Graph) based blockchain with enhanced reliability, privacy, security, and usability. Consensus algorithm is PoW based on original cryptonight. DERO is industry leading and the first blockchain to have bulletproofs, TLS encrypted Network.  
@@ -183,6 +184,17 @@ Tx private key can be obtained using get_tx_key command in dero-wallet-cli.
 Enter the *Tx private key* and *receiver address* in [DERO EXPLORER](https://explorer.dero.io)  
 ![DERO Explorer Proving Transaction](https://github.com/deroproject/documentation/raw/master/images/explorer-prove-tx.png)
 *DERO Explorer Proving Transaction*  
+
+#### DERO Network Dashboard
+&nbsp; &nbsp; &nbsp; &nbsp; DERO has two dashboard for stats monitor  
+[Modern Web based](http://stats.dero.io/)  
+&nbsp; &nbsp; &nbsp; &nbsp; To add your DERO daemon node in web based dahsboard [check](https://github.com/deroproject/dero-network-stats).  
+
+[Retro Cmdline DashBoard](http://ntework.dero.io)  
+&nbsp; &nbsp; &nbsp; &nbsp; To add your DERO daemon node in Retro dahsboard [check](https://git.dero.io/DeroProject/stats_client)  
+Use browser or [gotty-client](https://github.com/moul/gotty-client) in terminal to access dashboard.  
+`gotty-client -v2 network.dero.io:8084`
+
 
 
 
