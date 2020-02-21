@@ -1,21 +1,15 @@
 # Dero Mining
-Dero uses orignal **cryptonight** algorithm for mining.  
-[Pool list and mining details](https://forum.dero.io/t/dero-mining-pool-list/147)  
-[Dero Network hash distribution among various pools.](https://miningpoolstats.stream/dero)  
+Dero will be using AstroBWT CPU mining algo created by DeroProject.  
+Read more about AstroBWT [here](https://github.com/deroproject/astrobwt)
 
-### Some of the Dero mining pools:
-1. https://dero.fairhash.org/ 
-1. https://www.f2pool.com/ 
-1. http://pool.dero.live/ (Official pool)  
-1. https://dero.miner.rocks/ 
-1. http://dero.easyhash.pro/ 
-1. https://dero.fairhash.org/ 
-1. https://cnpool.cc/dero/  
-1. http://dero.superpools.online/  
-1. https://dero.herominers.com/ 
-1. https://dero.easypool.pro/
+### How to mine DERO:  
+1. [DERO Installation for Linux, Windows, Mac, FreeBSD, Arm etc.](https://github.com/deroproject/wiki/wiki#dero-installation)  
+1. [Run DERO daemon and Create wallet address](https://github.com/deroproject/wiki/wiki#next-step-after-dero-installation)  
+1. Run miner with wallet address and no. of threads based on your CPU.  
+``` ./dero-miner --wallet-address dEToYsDQtFoabzBCQbBDSqbkLURQyzmPRCLfeFtzRQA3NgVfU4HDbRpZQUKBzq59QU2QLcoAviYQ59FG4bu8T9pZ1woEQQstVq    --mining-threads 4 ```  
+
+**NB:** Check [here](https://github.com/deroproject/astrobwt#astrobwt-cpu-hash-rates) for reference CPU hashes.  
+**NB:** There are no mining pools for AstroBWT atm.  
 
 
-### Pool Operators 
-keep sharetime to 2-4 secs for better efficiency.After DERO Atlantis upgrade orignal CryptoNote Pool software does not work with DERO. There are some minor modifications to support 12 secs blocktime. [check here](https://git.dero.io/Captain/dero-pool)   
 
