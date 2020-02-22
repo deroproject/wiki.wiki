@@ -6,12 +6,13 @@ Read more about AstroBWT [here](https://github.com/deroproject/astrobwt)
 1. [DERO Installation for Linux, Windows, Mac, FreeBSD, Arm etc.](https://github.com/deroproject/wiki/wiki#dero-installation)  
 1. [Run DERO daemon and Create wallet address](https://github.com/deroproject/wiki/wiki#next-step-after-dero-installation)  
 1. Run miner with wallet address and no. of threads based on your CPU.  
-``` ./dero-miner --wallet-address dEToYsDQtFoabzBCQbBDSqbkLURQyzmPRCLfeFtzRQA3NgVfU4HDbRpZQUKBzq59QU2QLcoAviYQ59FG4bu8T9pZ1woEQQstVq    --mining-threads 4 ```  
+``` ./dero-miner --mining-threads 4 --daemon-rpc-address=http://explorer.dero.io:20206 --wallet-address dERoXHjNHFBabzBCQbBDSqbkLURQyzmPRCLfeFtzRQA3NgVfU4HDbRpZQUKBzq59QU2QLcoAviYQ59FG4bu8T9pZ1woERqciSL   ```  
 
 
 **NB 1:** Check [here](https://github.com/deroproject/astrobwt#astrobwt-cpu-hash-rates) for reference CPU hashes.  
 **NB 2:** There are no mining pools for AstroBWT atm.  
-**NB 3:** Earlier DERO uses CryptoNight Algo for mining.  
+**NB 3:** Replace  ```--daemon-rpc-address=http://explorer.dero.io:20206``` with your DERO daemon.  
+Incase DERO daemon running on local-host this option not required.
 
 
 
