@@ -12,7 +12,7 @@
     1. [Client Protocol](#client-protocol)
     1. [Dero Rocket Bulletproofs](#dero-rocket-bulletproofs)
     1. [51% Attack Resistant](#51-attack-resistant)
-1. [DERO Mining](#dero-mining) 
+1. [DERO CPU Mining](#dero-mining) 
 1. [DERO Installation](#dero-installation) 
     1. [Installation From Source](#installation-from-source)  
     1. [Installation From Binary](#installation-from-binary)  
@@ -114,7 +114,7 @@ Wallet RPC Default Port: 30309
 &nbsp; &nbsp; &nbsp; &nbsp; DERO DAG implementation builds outs a main chain from the DAG network of blocks which refers to main blocks (100% reward) and side blocks (8% rewards). Side blocks contribute to chain PoW security and thus traditional 51% attacks are not possible on DERO network. If DERO network finds another block at the same height, instead of choosing one, DERO include both blocks. Thus, rendering the 51% attack futile.
 
 #### DERO Mining  
-[Mining](https://github.com/deroproject/wiki/wiki/Mining)  
+[CPU Mining](https://github.com/deroproject/wiki/wiki/Mining)  
 
 #### DERO Installation
 &nbsp; &nbsp; &nbsp; &nbsp; DERO is written in golang and very easy to install both from source and binary. 
