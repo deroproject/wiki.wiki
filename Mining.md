@@ -11,8 +11,7 @@ Read more about AstroBWT [here](https://github.com/deroproject/astrobwt)
 
 **NB 1:** Check [here](https://github.com/deroproject/astrobwt#astrobwt-cpu-hash-rates) for reference CPU hashes.  
 **NB 2:** There are no mining pools for AstroBWT atm.  
-**NB 3:** Replace  ```--daemon-rpc-address=http://explorer.dero.io:20206``` with your DERO daemon.  
-Incase DERO daemon running on local-host this option not required.
+**NB 3:** Replace  ```--daemon-rpc-address=http://explorer.dero.io:20206``` with your DERO daemon if you are running your own daemon. Incase DERO daemon is running on local-host this option not required.
 
 
 
