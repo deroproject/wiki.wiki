@@ -17,9 +17,6 @@ Read more about AstroBWT [here](https://github.com/deroproject/astrobwt)
 DERO的硬分叉将在区块高度4550555进行，预计时间是2020年3月7日，GMT时间2点左右  
 https://medium.com/deroproject/release-astrobwt-acab338884aa  
 
-DERO的硬分叉将在区块高度4550555进行，预计时间是2020年3月7日，GMT时间2点左右  
-https://medium.com/deroproject/release-astrobwt-acab338884aa  
-
 1] DERO 的AstroBWT CPU 挖矿算法将被部署在主网上。  
 2] 硬分叉将在区块高度4550555进行，预计时间是2020年3月7日，GMT时间2点左右。  
 3] 所有人必须现在就更新你的DERO主程序，下载地址如下:  
