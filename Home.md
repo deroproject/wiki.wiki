@@ -188,12 +188,13 @@ Enter the *Tx private key* and *receiver address* in [DERO EXPLORER](https://exp
 #### DERO Network Dashboard
 &nbsp; &nbsp; &nbsp; &nbsp; DERO has two dashboard for stats monitor  
 [Modern Web based](http://stats.dero.io/)  
-&nbsp; &nbsp; &nbsp; &nbsp; To add your DERO daemon node in web based dahsboard [check](https://github.com/deroproject/dero-network-stats).  
+&nbsp; &nbsp; &nbsp; &nbsp; To add your DERO daemon node in web based dashboard [check](https://github.com/deroproject/dero-network-stats).  
 
 [Retro Cmdline DashBoard](http://ntework.dero.io)  
-&nbsp; &nbsp; &nbsp; &nbsp; To add your DERO daemon node in Retro dahsboard [check](https://git.dero.io/DeroProject/stats_client)  
+&nbsp; &nbsp; &nbsp; &nbsp; To add your DERO daemon node in Retro dashboard [check](https://git.dero.io/DeroProject/stats_client)  
 Use browser or [gotty-client](https://github.com/moul/gotty-client) in terminal to access dashboard.  
 `gotty-client -v2 network.dero.io:8084`
+![DERO Network Stats](https://raw.githubusercontent.com/deroproject/documentation/master/images/dagx4.png)
 
 
 
