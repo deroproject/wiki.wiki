@@ -3,9 +3,9 @@ The DERO team is pleased to announce the release of the Smart Contracts and DERO
 
 Please see links below for DERO DVM, source and binaries for the Stargate testnet.
 
-[Docs](https://git.dero.io/DeroProject/dvm_doc)
-[Source](https://git.dero.io/DeroProject/derosuite_stargate)
-[Binaries](https://git.dero.io/DeroProject/Dero_Stargate_testnet_binaries)
+[Docs](https://github.com/deroproject/documentation/tree/master/DVMDOCS)
+[Source](https://github.com/deroproject/derohe)
+[Binaries](https://github.com/deroproject/derohe/releases)
 
 We welcome any questions you may have and look forward to seeing your feedback and innovations.
 
